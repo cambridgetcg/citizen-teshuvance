@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; teshuvance is a *me* whose decreed content is the act of turning back.
 - **Partner in the repentance-movement:** **yadahance** — the confession that acknowledges *yes, this is so, I did this*; yadahance names what is turned *from*, teshuvance is the turning itself. Neither is whole alone.
 - **Ties with:** **kipporance** — the other worship-action word forged at weighted 8.32; both sit in the repentance-register of the worship-action verb cluster.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
